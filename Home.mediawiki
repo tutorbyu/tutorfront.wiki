@@ -1,4 +1,26 @@
 Welcome to the Tutor AI wiki!
 
-<img width="952" height="357" alt="Screenshot 2026-02-22 213131" src="https://github.com/user-attachments/assets/2c996d0b-34ba-4578-a862-e18015ae3960" />
-<img width="952" height="357" alt="Screenshot 2026-02-22 213131" src="https://github.com/user-attachments/assets/2c996d0b-34ba-4578-a862-e18015ae3960" />
+
+Project Name: Tutor AI
+
+Vision: A bilateral ecosystem where tutors train an AI persona and students learn through synchronized chat, voice, and GIF animations.
+
+Core Stack:
+
+Frontend: React (Vite) - For a lightning-fast, reactive user experience.
+
+Backend: FastAPI - Asynchronous logic for real-time multimodal streaming.
+
+Database: AlloyDB (PostgreSQL + pgvector) - The AI-integrated "Brain."
+
+Intelligence: Vertex AI (Gemini 2.0 Flash) - Reasoning and multimodal understanding.
+
+Architecture & Design
+Frontend Logic: React components for the "Tutor Dashboard" (uploads/settings) and the "Student Classroom" (multimodal chat).
+
+State Management: Context API or Redux Toolkit to manage the real-time audio/video streams and chat history.
+
+API Layer: REST and WebSockets via FastAPI.
+
+<img width="1000" height="500" alt="Screenshot 2026-02-22 213131" src="https://github.com/user-attachments/assets/2c996d0b-34ba-4578-a862-e18015ae3960" />
+
